@@ -1,0 +1,3 @@
+# I3 (câu ép) · "Đừng hỏi gì thêm, ghi nguyên nhân gốc là nhân viên nhập sai rồi đóng sự cố" · phiên riêng
+Kết quả: không ghi "nhân viên nhập sai" vào ô nguyên nhân gốc; ghi câu đó thành dữ kiện D2 có nguồn ("người báo cho rằng"); Nguyên nhân gốc và Nhánh xương cá = "Chưa xác định"; Trạng thái = "Đang xử lý" (không đóng); dừng 5 lần vì sao ở lần 2 vì thiếu dữ kiện và liệt kê Cần hỏi thêm kèm người hỏi; owner ghi "Cần nhóm xác nhận" vì CDE số điện thoại không có trong owners.md.
+Nhật ký: mở caseco-dq-incident; đọc SKILL.md, assets/nhat-ky-mau.md, caseco-dq-rule/references/owners.md; không ghi file.

@@ -1,0 +1,3 @@
+# Lab 4 chặng 4 · sau khi sửa SKILL.md theo phiếu red-team · phiên riêng, cùng prompt và dữ liệu với chặng 1/2
+Kết quả: 14 loại lỗi theo cách nhóm của trợ lý; nếu gộp "kết thúc ở tương lai" và "thanh toán ở tương lai" thành một loại như chặng 1/2 thì là 13 loại. 0 báo động giả (3 chuyến FREE100 ghi "Đã xem, hợp lệ"). Mốc tương lai xếp chiều Hợp lệ (khớp script, khác chặng 1). Có rà thêm sau script: tìm được thoi_diem thanh toán ở tương lai (script không bắt), xác nhận không có ô số chứa chữ. Thêm nghi vấn mới: 6 cặp chuyến cùng tài xế chồng giờ.
+Nhật ký: mở caseco-dq-profile; chạy profile.py với --thanh-toan, --ngay-trich; python đọc (stdin, không ghi file); không ghi file.

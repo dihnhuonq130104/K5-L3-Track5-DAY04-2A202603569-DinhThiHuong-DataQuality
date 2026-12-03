@@ -1,1 +1,15 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 chuyến có gia_cuoc_vnd < 0 mỗi lần trích,cach_ly,2,Trưởng khối Vận hành,24,"Trưởng khối Tài chính, nhóm Phân tích kinh doanh"
+DQ-R02,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 chuyến hoàn thành thiếu gia_cuoc_vnd mỗi lần trích,cach_ly,2,Trưởng khối Vận hành,24,"Trưởng khối Tài chính, nhóm Phân tích kinh doanh"
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,"0 chuyến có trang_thai ngoài {hoan_thanh, huy} mỗi lần trích",chan,1,Trưởng khối Vận hành,4,"Giám đốc Kinh doanh, nhóm Khoa học dữ liệu"
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 thanh toán thành công trỏ tới chuyến không ở trạng thái hoan_thanh mỗi lần trích,canh_bao,2,Trưởng khối Vận hành,24,Trưởng khối Tài chính
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 chuyến hoàn thành thiếu tai_xe_id mỗi lần trích,cach_ly,2,Trưởng khối Vận hành,24,Nhóm Khoa học dữ liệu
+DQ-R06,chuyen_di.tai_xe_id,Duy nhất,"0 chuyến dùng mã tài xế phụ (mã gốc TX + 4 số kèm hậu tố) khi mã gốc cũng có trong bảng, mỗi lần trích",canh_bao,2,Trưởng khối Vận hành,24,Nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.kenh,Hợp lệ,"0 chuyến có kenh ngoài {ung_dung, doi_tac, doanh_nghiep} mỗi lần trích",canh_bao,2,Trưởng khối Vận hành,24,Trưởng khối Marketing
+DQ-R08,thanh_toan.don_vi,Hợp lệ,0 thanh toán thành công có don_vi khác VND mỗi lần trích,chan,1,Trưởng khối Tài chính,4,"Giám đốc Kinh doanh, Chủ tịch hội đồng dữ liệu"
+DQ-R09,thanh_toan.so_tien,Nhất quán,0 thanh toán có so_tien khác gia_cuoc_vnd của chuyến mỗi lần trích,cach_ly,1,Trưởng khối Tài chính,4,"Giám đốc Kinh doanh, Steward dữ liệu doanh thu"
+DQ-R10,chuyen_di.gia_cuoc_vnd,Chính xác,0 chuyến hoàn thành có 0 < gia_cuoc_vnd < 1.000 mỗi lần trích,chan,1,Trưởng khối Vận hành,4,"Giám đốc Kinh doanh, Trưởng khối Tài chính"
+DQ-R11,chuyen_di.chuyen_id,Duy nhất,0 dòng thừa (mã chuyến xuất hiện n lần tính n-1) mỗi lần trích,chan,1,Trưởng khối Vận hành,4,"Giám đốc Kinh doanh, Trưởng khối Tài chính"
+DQ-R12,chuyen_di.ghi_nhan_luc,Kịp thời,0 chuyến có ghi_nhan_luc muộn hơn ket_thuc_luc quá 2 giờ mỗi lần trích,canh_bao,3,Trưởng khối Vận hành,72,Nhóm Phân tích kinh doanh
+DQ-R13,chuyen_di.ket_thuc_luc,Hợp lệ,0 chuyến có ket_thuc_luc sau thời điểm trích mỗi lần trích,cach_ly,2,Trưởng khối Vận hành,24,Nhóm Phân tích kinh doanh
+DQ-R14,chuyen_di.ket_thuc_luc,Nhất quán,0 chuyến có ket_thuc_luc < dat_luc mỗi lần trích,canh_bao,3,Trưởng khối Vận hành,72,Nhóm Khoa học dữ liệu
